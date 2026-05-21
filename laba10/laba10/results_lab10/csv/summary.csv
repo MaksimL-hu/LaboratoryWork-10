@@ -1,0 +1,4 @@
+key;title;input_file;sample_rate;channels_original;duration_sec;pitch_min_hz;pitch_max_hz;richest_f0_hz;richest_time_sec;harmonic_count
+a;Гласный А;aaa.wav;44100;1;8.962902;93.235;1225.000;135.692;4.945;14
+i;Гласный И;iii.wav;44100;1;9.914921;105.502;1225.000;1225.000;0.125;14
+animal;Имитация животного / крик;gav.wav;44100;1;8.126984;110.526;1225.000;1225.000;6.965;13
